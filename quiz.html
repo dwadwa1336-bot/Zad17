@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Quiz - Kioto</title>
+    <link rel="stylesheet" href="styl.css">
+</head>
+<body>
+    <nav>
+        <ul>
+            <li><a href="index.html">Strona Główna</a></li>
+            <li><a href="galeria.html">Galeria</a></li>
+            <li><a href="quiz.html" class="aktywny">Informacje i Quiz</a></li>
+        </ul>
+    </nav>
+
+    <header>
+        <h1>Sprawdź swoją wiedzę!</h1>
+        <p>Czy uważnie czytałeś informacje na stronie głównej?</p>
+    </header>
+
+    <main>
+        <section class="sekcja-quizu">
+            <form id="formularz-quizu">
+                <div class="pytanie">
+                    <p>1. Przez ile lat Kioto było stolicą Japonii?</p>
+                    <label><input type="radio" name="pyt1" value="a"> Ponad 100 lat</label><br>
+                    <label><input type="radio" name="pyt1" value="b"> Ponad 1000 lat</label><br>
+                    <label><input type="radio" name="pyt1" value="c"> Nigdy nie było stolicą</label>
+                </div>
+
+                <div class="pytanie">
+                    <p>2. Na jakiej japońskiej wyspie leży Kioto?</p>
+                    <label><input type="radio" name="pyt2" value="a"> Honsiu</label><br>
+                    <label><input type="radio" name="pyt2" value="b"> Hokkaido</label><br>
+                    <label><input type="radio" name="pyt2" value="c"> Okinawa</label>
+                </div>
+
+                <div class="pytanie">
+                    <p>3. Jak nazywają się tradycyjne drewniane domy w Kioto?</p>
+                    <label><input type="radio" name="pyt3" value="a"> Sushi</label><br>
+                    <label><input type="radio" name="pyt3" value="b"> Machiya</label><br>
+                    <label><input type="radio" name="pyt3" value="c"> Katana</label>
+                </div>
+
+                <button type="submit" id="przycisk-sprawdz">Sprawdź wynik</button>
+            </form>
+            <div id="wynik-quizu"></div>
+        </section>
+    </main>
+
+    <footer>
+        <p>2026 Projekt Wymarzone Wakacje</p>
+    </footer>
+
+    <script src="skrypt.js"></script>
+</body>
+</html>

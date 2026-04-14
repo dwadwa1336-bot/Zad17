@@ -1,0 +1,172 @@
+/* Kolory */
+:root {
+    --kolor-glowny: #d85a71; 
+    --kolor-tla: #faf9f6; 
+    --kolor-tekstu: #333333;
+    --tlo-nawigacji: #2c3e50;
+    --kolor-akcentu: #4a6c6f;
+}
+
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: var(--kolor-tla);
+    color: var(--kolor-tekstu);
+    line-height: 1.6;
+}
+
+/* --- NAWIGACJA --- */
+nav {
+    background-color: var(--tlo-nawigacji);
+    padding: 15px 0;
+}
+
+nav ul {
+    list-style-type: none;
+    text-align: center;
+}
+
+nav ul li {
+    display: inline;
+    margin: 0 15px;
+}
+
+nav ul li a {
+    color: white;
+    text-decoration: none;
+    font-size: 1.1em;
+    padding: 8px 15px;
+    border-radius: 5px;
+    transition: background-color 0.3s;
+}
+
+nav ul li a:hover, nav ul li a.aktywny {
+    background-color: var(--kolor-glowny);
+}
+
+/* --- NAGŁÓWKI --- */
+header {
+    text-align: center;
+    padding: 60px 20px;
+    background: linear-gradient(rgba(44, 62, 80, 0.8), rgba(44, 62, 80, 0.8)), url('https://picsum.photos/seed/bg/1200/400') center/cover;
+    color: white;
+}
+
+header h1 {
+    font-size: 3em;
+    margin-bottom: 10px;
+}
+
+main {
+    max-width: 1000px;
+    margin: 40px auto;
+    padding: 0 20px;
+}
+
+h2 {
+    color: var(--kolor-akcentu);
+    border-bottom: 2px solid var(--kolor-glowny);
+    padding-bottom: 10px;
+    margin-bottom: 20px;
+}
+
+/* --- ZDJĘĆIA NA STRONIE GŁÓWNEJ --- */
+.siatka-zdjec {
+    display: flex;
+    justify-content: space-between;
+    gap: 15px;
+    margin-top: 20px;
+}
+
+.siatka-zdjec img {
+    width: 32%;
+    border-radius: 8px;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+    transition: transform 0.3s;
+}
+
+.siatka-zdjec img:hover {
+    transform: scale(1.05);
+}
+
+/* --- PRZYCISKI --- */
+button {
+    background-color: var(--kolor-glowny);
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    font-size: 1.1em;
+    border-radius: 5px;
+    cursor: pointer;
+    margin-top: 15px;
+    transition: background-color 0.3s;
+}
+
+button:hover {
+    background-color: #b84357;
+}
+
+/* ---  GALERIA --- */
+.kontener-slidera {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 20px;
+    margin-top: 30px;
+}
+
+.opakowanie-zdjecia {
+    text-align: center;
+}
+
+#zdjecie-slidera {
+    max-width: 800px;
+    width: 100%;
+    height: 500px;
+    object-fit: cover;
+    border-radius: 10px;
+    box-shadow: 0 6px 15px rgba(0,0,0,0.2);
+}
+
+.przycisk-slidera {
+    font-size: 1.5em;
+    background-color: var(--kolor-akcentu);
+}
+
+/* --- QUIZ --- */
+.sekcja-quizu {
+    background: white;
+    padding: 30px;
+    border-radius: 10px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.05);
+}
+
+.pytanie {
+    margin-bottom: 20px;
+}
+
+.pytanie p {
+    font-weight: bold;
+    margin-bottom: 10px;
+}
+
+#wynik-quizu {
+    margin-top: 20px;
+    font-weight: bold;
+    font-size: 1.2em;
+}
+
+/* --- STOPKA --- */
+footer {
+    text-align: center;
+    padding: 20px;
+    background-color: var(--tlo-nawigacji);
+    color: white;
+    margin-top: 50px;
+}
